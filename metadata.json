@@ -1,0 +1,5 @@
+{
+  "name": "AI Classroom Assistant",
+  "description": "A friendly AI chatbot designed to help students with routine questions about their assignments and classes by interacting with Google Classroom data. Ask about due dates, what was covered in the last lecture, and more.",
+  "requestFramePermissions": []
+}
